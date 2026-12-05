@@ -1,0 +1,6 @@
+{
+  "name": "Havenly",
+  "description": "Curated homes with character, comfort, and a true sense of place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

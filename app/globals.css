@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --havenly-blush: #fae0d5;
+  --havenly-canvas: #f4f4f2;
+  --havenly-paper: #faf9f7;
+  --havenly-ink: #1a1a18;
+  --havenly-muted: #686864;
+  --havenly-hairline: rgba(26, 26, 24, 0.1);
+}
+
+html {
+  background-color: var(--havenly-canvas);
+  color: var(--havenly-ink);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--havenly-canvas);
+  color: var(--havenly-ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Soft pastel blurred mesh backdrops matching the Havenly stamp cards */
+.havenly-mesh-handpicked {
+  background-color: #d8d9b8;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(243, 166, 122, 0.92) 0%, transparent 56%),
+    radial-gradient(circle at 85% 24%, rgba(139, 179, 62, 0.92) 0%, transparent 58%),
+    radial-gradient(circle at 22% 88%, rgba(154, 184, 92, 0.88) 0%, transparent 54%),
+    radial-gradient(circle at 80% 85%, rgba(164, 194, 78, 0.9) 0%, transparent 55%),
+    radial-gradient(circle at 50% 50%, rgba(240, 232, 224, 0.95) 0%, transparent 72%);
+}
+
+.havenly-mesh-places {
+  background-color: #f6e2d8;
+  background-image:
+    radial-gradient(circle at 15% 22%, rgba(245, 164, 176, 0.92) 0%, transparent 56%),
+    radial-gradient(circle at 86% 24%, rgba(251, 224, 118, 0.92) 0%, transparent 58%),
+    radial-gradient(circle at 18% 85%, rgba(244, 152, 168, 0.88) 0%, transparent 55%),
+    radial-gradient(circle at 82% 84%, rgba(250, 232, 92, 0.94) 0%, transparent 58%),
+    radial-gradient(circle at 50% 50%, rgba(252, 240, 235, 0.92) 0%, transparent 72%);
+}
+
+.havenly-mesh-lifestyle {
+  background-color: #dce4ea;
+  background-image:
+    radial-gradient(circle at 16% 20%, rgba(196, 214, 230, 0.92) 0%, transparent 58%),
+    radial-gradient(circle at 84% 22%, rgba(198, 176, 86, 0.88) 0%, transparent 56%),
+    radial-gradient(circle at 18% 84%, rgba(235, 232, 216, 0.9) 0%, transparent 58%),
+    radial-gradient(circle at 80% 82%, rgba(176, 206, 242, 0.92) 0%, transparent 58%),
+    radial-gradient(circle at 50% 48%, rgba(242, 238, 226, 0.9) 0%, transparent 72%);
+}
+
+/* Scalloped white postage-stamp cutout frame via pure CSS radial strips */
+.havenly-stamp-frame {
+  position: relative;
+  padding: 13px;
+}
+
+.havenly-stamp-core {
+  position: absolute;
+  inset: 7px;
+  background-color: #ffffff;
+  z-index: 0;
+}
+
+.havenly-stamp-edge-top {
+  position: absolute;
+  top: 0;
+  left: 7px;
+  right: 7px;
+  height: 8px;
+  background-image: radial-gradient(circle at 50% 0, transparent 4.8px, #ffffff 5.2px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+  z-index: 0;
+}
+
+.havenly-stamp-edge-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 7px;
+  right: 7px;
+  height: 8px;
+  background-image: radial-gradient(circle at 50% 100%, transparent 4.8px, #ffffff 5.2px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+  z-index: 0;
+}
+
+.havenly-stamp-edge-left {
+  position: absolute;
+  left: 0;
+  top: 7px;
+  bottom: 7px;
+  width: 8px;
+  background-image: radial-gradient(circle at 0 50%, transparent 4.8px, #ffffff 5.2px);
+  background-size: 8px 16px;
+  background-repeat: repeat-y;
+  z-index: 0;
+}
+
+.havenly-stamp-edge-right {
+  position: absolute;
+  right: 0;
+  top: 7px;
+  bottom: 7px;
+  width: 8px;
+  background-image: radial-gradient(circle at 100% 50%, transparent 4.8px, #ffffff 5.2px);
+  background-size: 8px 16px;
+  background-repeat: repeat-y;
+  z-index: 0;
+}
+
+.havenly-stamp-shadow {
+  filter: drop-shadow(0 14px 28px rgba(26, 26, 24, 0.14));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gsap-word {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
